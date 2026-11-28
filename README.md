@@ -1,7 +1,7 @@
 # Bounded Agentic Execution Architecture
-[![Bounded Execution Tests](https://github.com/RizAISystems/bounded-agentic-execution-architecture/actions/workflows/tests.yml/badge.svg)](https://github.com/RizAISystems/bounded-agentic-execution-architecture/actions/workflows/tests.yml)
+[![Bounded Execution Tests](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/actions/workflows/tests.yml/badge.svg)](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/actions/workflows/tests.yml)
 
-**[Technical overview](https://riz-ai.rz07860.chatgpt.site/technology-opportunities/governed-agentic-execution/)** · **[Engineering portfolio](https://riz-ai.rz07860.chatgpt.site/)**
+**[ILLAA Engineering overview](https://illaa.ai/engineering/)**
 
 **Recorded evidence:** 4/4 focused synthetic reference tests passed at the documented milestone. This public architectural reference is not an enterprise production deployment.
 
@@ -276,6 +276,8 @@ This repository will expand the reference architecture with:
 **Riz Datoo**  
 Intelligent Autonomous Systems & Innovation Architect | AI Systems Engineer | Inventor of Original Technologies
 
-[Engineering Portfolio](https://riz-ai.rz07860.chatgpt.site/)  
-[LinkedIn](https://www.linkedin.com/in/rizrz)  
-[X](https://x.com/RizD200)
+[ILLAA Engineering](https://illaa.ai/)
+
+## Copyright and licensing
+
+© 2026 Rizwan Datoo, trading as ILLAA Engineering. Public reference; commercial licensing by agreement.
