@@ -1,4 +1,7 @@
 # Bounded Agentic Execution Architecture
+
+**Related proof:** [Rerun the synthetic warehouse handoff tests](https://illaa.ai/workflow-verification/#synthetic) to compare expected and recorded outcomes for approvals, duplicate requests and receiving-record mismatches.
+
 [![Bounded Execution Tests](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/actions/workflows/tests.yml/badge.svg)](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/actions/workflows/tests.yml)
 
 **[ILLAA Engineering overview](https://illaa.ai/engineering/)**
