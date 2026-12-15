@@ -179,6 +179,10 @@ The demo uses a synthetic recipient adapter and in-memory approvals scoped to on
 
 Keep the same report ID and content for a retry. A fresh approval is required. The tool checks that exact receiving record before attempting publication. If the record already contains the expected bytes, it returns `reconciled`. If the ID has different content, it fails without replacing it. An absent record can be created once. A failure after publication can be reconciled on retry without creating a second report. Plug in separate adapters for nested paths and other receiving systems with their own scope and reconciliation rules.
 
+### Tool result validation
+
+The dispatcher records completion only when the result satisfies the tool's success contract. The default accepts Boolean `True` or a dictionary with at least one Boolean `executed` or `ok` flag, with every reported flag set to `True`. Register `validate_result` for tools with a different receipt format. The validator must return Boolean `True` after checking that receipt. An explicit Boolean failure, a missing result or a validator error records `FAILED_VALIDATION`. The original result is available for inspection and the dispatcher does not retry automatically.
+
 ## Execution contract
 
 Before an external action is executed, the system should be able to answer:

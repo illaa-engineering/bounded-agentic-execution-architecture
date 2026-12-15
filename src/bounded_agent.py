@@ -50,6 +50,7 @@ class ToolRegistry:
     def __init__(self) -> None:
         self._tools: dict[str, Callable[..., Any]] = {}
         self._approval_adapters: dict[str, Callable[..., PreparedInvocation]] = {}
+        self._result_validators: dict[str, Callable[[Any], bool]] = {}
 
     def register(
         self,
@@ -57,8 +58,10 @@ class ToolRegistry:
         fn: Callable[..., Any],
         *,
         prepare: Callable[..., PreparedInvocation] | None = None,
+        validate_result: Callable[[Any], bool] | None = None,
     ) -> None:
         self._tools[name] = fn
+        self._set_result_validator(name, validate_result)
         if prepare is None:
             self._approval_adapters.pop(name, None)
         else:
@@ -68,9 +71,23 @@ class ToolRegistry:
         self,
         name: str,
         prepare: Callable[..., PreparedInvocation],
+        *,
+        validate_result: Callable[[Any], bool] | None = None,
     ) -> None:
         self._tools.pop(name, None)
         self._approval_adapters[name] = prepare
+        self._set_result_validator(name, validate_result)
+
+    def _set_result_validator(
+        self, name: str, validator: Callable[[Any], bool] | None
+    ) -> None:
+        if validator is None:
+            self._result_validators.pop(name, None)
+        else:
+            self._result_validators[name] = validator
+
+    def validate_result(self, name: str, output: Any) -> tuple[bool, str]:
+        return Validator.post_execute(output, self._result_validators.get(name))
 
     def prepare(self, name: str, payload: dict[str, Any]) -> PreparedInvocation:
         # The trusted adapter checks scope and binds dispatch to the same destination.
@@ -126,11 +143,39 @@ class Validator:
         return True, "Pre-execution validation passed."
 
     @staticmethod
-    def post_execute(output: Any) -> tuple[bool, str]:
+    def post_execute(
+        output: Any, result_validator: Callable[[Any], bool] | None = None
+    ) -> tuple[bool, str]:
         if output is None:
             return False, "Tool returned no verifiable result."
 
+        if output is False or (
+            isinstance(output, dict)
+            and any(output.get(key) is False for key in ("executed", "ok"))
+        ):
+            return False, "Tool explicitly reported failure."
+
+        try:
+            valid = (
+                Validator.default_result_succeeded(output)
+                if result_validator is None
+                else result_validator(output)
+            )
+        except Exception:
+            return False, "Tool result validator could not verify success."
+
+        if valid is not True:
+            return False, "Tool result did not satisfy its success contract."
         return True, "Post-execution validation passed."
+
+    @staticmethod
+    def default_result_succeeded(output: Any) -> bool:
+        if output is True:
+            return True
+        if not isinstance(output, dict):
+            return False
+        flags = [output[key] for key in ("executed", "ok") if key in output]
+        return bool(flags) and all(flag is True for flag in flags)
 
 
 class EvidenceLog:
@@ -267,7 +312,7 @@ class BoundedAgent:
                 evidence=evidence.records,
             )
 
-        valid, reason = Validator.post_execute(output)
+        valid, reason = self.tools.validate_result(action.tool, output)
         evidence.add("POST_VALIDATION", reason)
 
         if not valid:

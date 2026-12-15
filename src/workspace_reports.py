@@ -27,7 +27,16 @@ class WorkspaceReports:
             self._root_fd = None
 
     def register(self, tools: ToolRegistry, name: str = "write_workspace_report") -> None:
-        tools.register_approval_tool(name, self.prepare)
+        tools.register_approval_tool(name, self.prepare, validate_result=self._receipt_verified)
+
+    @staticmethod
+    def _receipt_verified(output: object) -> bool:
+        return (
+            isinstance(output, dict)
+            and isinstance(output.get("report"), str)
+            and bool(output["report"])
+            and output.get("outcome") in ("created", "reconciled")
+        )
 
     def prepare(self, report_id: str, content: str) -> PreparedInvocation:
         if not isinstance(report_id, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,63}", report_id):

@@ -24,8 +24,14 @@ def prepare_message(recipient: str, message: str) -> PreparedInvocation:
     return PreparedInvocation(recipient, partial(send_message, recipient, message))
 
 
+def message_delivered(output: object) -> bool:
+    return isinstance(output, dict) and output.get("delivered") is True
+
+
 tools = ToolRegistry()
-tools.register("send_message", send_message, prepare=prepare_message)
+tools.register(
+    "send_message", send_message, prepare=prepare_message, validate_result=message_delivered
+)
 
 
 def run_case(

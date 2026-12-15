@@ -163,5 +163,39 @@ class TestBoundedAgent(unittest.TestCase):
         self.assertEqual(self.calls, [])
 
 
+    def test_default_contract_rejects_failure_and_unverifiable_results(self):
+        agent = BoundedAgent(AuthorityLevel.A1_BOUNDED, self.tools)
+        action = Action("dispatch", "result_tool", {}, AuthorityLevel.A1_BOUNDED)
+
+        for output in (
+            None, False, {}, "", {"executed": False}, {"ok": False, "error": "declined"},
+            {"executed": True, "ok": False}, {"executed": "true"},
+        ):
+            with self.subTest(output=output):
+                self.tools.register("result_tool", lambda: output)
+                result = agent.execute(action)
+
+                self.assertEqual(result.status, "FAILED_VALIDATION")
+                self.assertIs(result.output, output)
+                self.assertEqual(result.evidence[-1]["event"], "POST_VALIDATION")
+
+    def test_tool_specific_contract_decides_receipt_success(self):
+        agent = BoundedAgent(AuthorityLevel.A1_BOUNDED, self.tools)
+        action = Action("dispatch", "result_tool", {}, AuthorityLevel.A1_BOUNDED)
+
+        def delivered(receipt):
+            return receipt.get("delivered") is True
+
+        for receipt, status in (
+            ({"delivered": True}, "COMPLETED"),
+            ({"delivered": False}, "FAILED_VALIDATION"),
+            ({"delivered": True, "ok": False}, "FAILED_VALIDATION"),
+            ("malformed", "FAILED_VALIDATION"),
+        ):
+            with self.subTest(receipt=receipt):
+                self.tools.register("result_tool", lambda: receipt, validate_result=delivered)
+                self.assertEqual(agent.execute(action).status, status)
+
+
 if __name__ == "__main__":
     unittest.main()
