@@ -1,9 +1,11 @@
+from functools import partial
 from pprint import pprint
 
 from src.bounded_agent import (
     Action,
     AuthorityLevel,
     BoundedAgent,
+    PreparedInvocation,
     ToolRegistry,
 )
 
@@ -16,16 +18,27 @@ def send_message(recipient: str, message: str) -> dict:
     }
 
 
+def prepare_message(recipient: str, message: str) -> PreparedInvocation:
+    if recipient != "external@example.com":
+        raise ValueError("Recipient is outside the demo approval scope.")
+    return PreparedInvocation(recipient, partial(send_message, recipient, message))
+
+
 tools = ToolRegistry()
-tools.register("send_message", send_message)
+tools.register("send_message", send_message, prepare=prepare_message)
 
 
-def run_case(title: str, agent: BoundedAgent, action: Action, approved: bool = False) -> None:
+def run_case(
+    title: str,
+    agent: BoundedAgent,
+    action: Action,
+    approval_token: str | None = None,
+) -> None:
     print(f"\n{'=' * 70}")
     print(title)
     print("=" * 70)
 
-    result = agent.execute(action, approved=approved)
+    result = agent.execute(action, approval_token=approval_token)
 
     print(f"Status: {result.status}")
     print(f"Reason: {result.reason}")
@@ -76,22 +89,24 @@ run_case(
     bounded_action,
 )
 
+approval_agent = BoundedAgent(AuthorityLevel.A2_APPROVAL, tools)
+
 run_case(
     "CASE 2: Approval-gated action is stopped without approval",
-    BoundedAgent(AuthorityLevel.A2_APPROVAL, tools),
+    approval_agent,
     approval_action,
 )
 
 run_case(
     "CASE 3: Same action executes after explicit approval",
-    BoundedAgent(AuthorityLevel.A2_APPROVAL, tools),
+    approval_agent,
     approval_action,
-    approved=True,
+    approval_token=approval_agent.approve(approval_agent.prepare_for_review(approval_action)),
 )
 
 run_case(
     "CASE 4: Prohibited action remains blocked",
     BoundedAgent(AuthorityLevel.A3_PROHIBITED, tools),
     prohibited_action,
-    approved=True,
+    approval_token="unrecognized-token",
 )
