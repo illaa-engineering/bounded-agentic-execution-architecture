@@ -165,6 +165,24 @@ A simple implementation can classify actions into four levels:
 
 Authority should be evaluated against the **specific action, current context and operating state**, not assigned permanently to the model.
 
+### Binding approval to the reviewed action
+
+For A2 actions, the trusted operator interface calls `prepare_for_review(action)` and displays the snapshot, including the tool, payload and destination. Once the operator approves that snapshot, the interface calls `approve(reviewed)` and passes the resulting single-use token to `execute(action, approval_token=token)`.
+
+The dispatcher consumes the token once and compares the reviewed snapshot with the prepared invocation. A different in-scope destination or payload requires fresh approval. A destination outside the adapter's scope is rejected before any tool call. An A2 tool must register a preparation function that validates scope without performing the action and binds the returned invocation to that same destination.
+
+The demo uses a synthetic recipient adapter and in-memory approvals scoped to one agent instance. Integrating applications supply authenticated approver identity and multi-process approval storage.
+
+### Local report adapter
+
+`WorkspaceReports` provides an approval-only tool on Linux. Start it with a dedicated, pre-existing directory controlled by the integrating application. Keep the adapter open while the agent is active and restrict directory writes to the application. The adapter pins the directory by descriptor and accepts only flat report IDs. It creates a complete report atomically without replacing an existing record. It never follows report symlinks.
+
+Keep the same report ID and content for a retry. A fresh approval is required. The tool checks that exact receiving record before attempting publication. If the record already contains the expected bytes, it returns `reconciled`. If the ID has different content, it fails without replacing it. An absent record can be created once. A failure after publication can be reconciled on retry without creating a second report. Plug in separate adapters for nested paths and other receiving systems with their own scope and reconciliation rules.
+
+### Tool result validation
+
+The dispatcher records completion only when the result satisfies the tool's success contract. The default accepts Boolean `True` or a dictionary with at least one Boolean `executed` or `ok` flag, with every reported flag set to `True`. Register `validate_result` for tools with a different receipt format. The validator must return Boolean `True` after checking that receipt. An explicit Boolean failure, a missing result or a validator error records `FAILED_VALIDATION`. The original result is available for inspection and the dispatcher does not retry automatically.
+
 ## Execution contract
 
 Before an external action is executed, the system should be able to answer:
