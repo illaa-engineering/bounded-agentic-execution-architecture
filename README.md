@@ -1,1 +1,306 @@
-IyBCb3VuZGVkIEFnZW50aWMgRXhlY3V0aW9uIEFyY2hpdGVjdHVyZQoKKipSZWxhdGVkIHByb29mOioqIFtSdW4gdGhlIHNlcGFyYXRlIDEyLWNoZWNrIHN5bnRoZXRpYyB3YXJlaG91c2UgZXhhbXBsZV0oaHR0cHM6Ly9pbGxhYS5haS93b3JrZmxvdy12ZXJpZmljYXRpb24vI3N5bnRoZXRpYyksIGluY2x1ZGluZyB0aW1lb3V0cyBiZWZvcmUgYW5kIGFmdGVyIGEgd3JpdGUuCgpbIVtCb3VuZGVkIEV4ZWN1dGlvbiBUZXN0c10oaHR0cHM6Ly9naXRodWIuY29tL2lsbGFhLWVuZ2luZWVyaW5nL2JvdW5kZWQtYWdlbnRpYy1leGVjdXRpb24tYXJjaGl0ZWN0dXJlL2FjdGlvbnMvd29ya2Zsb3dzL3Rlc3RzLnltbC9iYWRnZS5zdmcpXShodHRwczovL2dpdGh1Yi5jb20vaWxsYWEtZW5naW5lZXJpbmcvYm91bmRlZC1hZ2VudGljLWV4ZWN1dGlvbi1hcmNoaXRlY3R1cmUvYWN0aW9ucy93b3JrZmxvd3MvdGVzdHMueW1sKQoKKipbSUxMQUEgRW5naW5lZXJpbmcgb3ZlcnZpZXddKGh0dHBzOi8vaWxsYWEuYWkvZW5naW5lZXJpbmcvKSoqCgoqKkRlY2VtYmVyIDIwMjYgdXBkYXRlOioqIFtQb3N0LW1lcmdlIENJIHBhc3NlZCBvbiBgMDI1ZjliY2BdKGh0dHBzOi8vZ2l0aHViLmNvbS9pbGxhYS1lbmdpbmVlcmluZy9ib3VuZGVkLWFnZW50aWMtZXhlY3V0aW9uLWFyY2hpdGVjdHVyZS9hY3Rpb25zL3J1bnMvNDk2NTU4MDU2MTgpLiBTZWUgW1BSICMxXShodHRwczovL2dpdGh1Yi5jb20vaWxsYWEtZW5naW5lZXJpbmcvYm91bmRlZC1hZ2VudGljLWV4ZWN1dGlvbi1hcmNoaXRlY3R1cmUvcHVsbC8xKSBmb3IgdGhlIGluZGVwZW5kZW50IHJldmlldyBhY2tub3dsZWRnbWVudCBhbmQgZml4ZXMuCgoqKk9yaWdpbmFsIG1pbGVzdG9uZToqKiA0LzQgZm9jdXNlZCBzeW50aGV0aWMgcmVmZXJlbmNlIHRlc3RzIHBhc3NlZCBhdCB0aGUgZG9jdW1lbnRlZCBtaWxlc3RvbmUuIFRoaXMgcHVibGljIGFyY2hpdGVjdHVyYWwgcmVmZXJlbmNlIGlzIG5vdCBhbiBlbnRlcnByaXNlIHByb2R1Y3Rpb24gZGVwbG95bWVudC4KCkEgcmVmZXJlbmNlIGFyY2hpdGVjdHVyZSBmb3IgQUkgc3lzdGVtcyB0aGF0IGNhbiByZWFzb24sIHNlbGVjdCB0b29scyBhbmQgZXhlY3V0ZSBhY3Rpb25zIHdoaWxlIHJlbWFpbmluZyBpbnNpZGUgZXhwbGljaXQgYXV0aG9yaXR5LCB2YWxpZGF0aW9uIGFuZCBvYnNlcnZhYmlsaXR5IGJvdW5kYXJpZXMuCgpUaGUgb2JqZWN0aXZlIGlzIG5vdCBtYXhpbXVtIGF1dG9ub215LgoKVGhlIG9iamVjdGl2ZSBpcyAqKnVzZWZ1bCBhdXRvbm9teSB3aXRoIGNvbnRyb2xsZWQgYXV0aG9yaXR5LCBldmlkZW5jZSBhbmQgYWNjb3VudGFiaWxpdHkuKioKCiMjIFdoeSB0aGlzIGFyY2hpdGVjdHVyZSBleGlzdHMKCk1vc3QgQUkgc3lzdGVtcyBzdG9wIGF0IGdlbmVyYXRpb24gb3IgcmVjb21tZW5kYXRpb24uCgpBIG1vcmUgY2FwYWJsZSBzeXN0ZW0gbWF5IG5lZWQgdG86CgoxLiBpbnRlcnByZXQgY2hhbmdpbmcgY29udGV4dAoyLiBkZXRlcm1pbmUgd2hhdCBzaG91bGQgaGFwcGVuIG5leHQKMy4gc2VsZWN0IGFwcHJvcHJpYXRlIHRvb2xzIG9yIHNlcnZpY2VzCjQuIGRldGVybWluZSB3aGV0aGVyIGFuIGFjdGlvbiBpcyBwZXJtaXR0ZWQKNS4gcmVxdWVzdCBhcHByb3ZhbCB3aGVuIGF1dGhvcml0eSBpcyBpbnN1ZmZpY2llbnQKNi4gZXhlY3V0ZSBwZXJtaXR0ZWQgYWN0aW9ucwo3LiB2YWxpZGF0ZSB0aGUgcmVzdWx0CjguIHByZXNlcnZlIHN0YXRlIGFuZCBldmlkZW5jZQo5LiBkZXRlY3QgZmFpbHVyZSBvciB1bmNlcnRhaW50eQoxMC4gZXNjYWxhdGUgcmF0aGVyIHRoYW4gZXhjZWVkIGl0cyBhdXRob3JpdHkKClRoZSBlbmdpbmVlcmluZyBjaGFsbGVuZ2UgaXMgdGhlcmVmb3JlIG5vdCBzaW1wbHkgcmVhc29uaW5nIHF1YWxpdHkuCgpJdCBpcyB0aGUgZGVzaWduIG9mIHRoZSBjb21wbGV0ZSBjb250cm9sIHN5c3RlbSBhcm91bmQgcmVhc29uaW5nLgoKIyMgQXJjaGl0ZWN0dXJlCgpgYGBtZXJtYWlkCmZsb3djaGFydCBURAogICAgQVsiT2JqZWN0aXZlIC8gRXZlbnQiXSAtLT4gQlsiQ29udGV4dCBBc3NlbWJseSJdCiAgICBCIC0tPiBDWyJSZWFzb25pbmcgYW5kIFBsYW5uaW5nIl0KICAgIEMgLS0+IERbIlByb3Bvc2VkIEFjdGlvbiJdCgogICAgRCAtLT4gRXsiQXV0aG9yaXR5IENoZWNrIn0KCiAgICBFIC0tPnxQZXJtaXR0ZWR8IEZbIlByZS1FeGVjdXRpb24gVmFsaWRhdGlvbiJdCiAgICBFIC0tPnxBcHByb3ZhbCBSZXF1aXJlZHwgR1siSHVtYW4gQXBwcm92YWwgR2F0ZSJdCiAgICBFIC0tPnxOb3QgUGVybWl0dGVkfCBIWyJSZWplY3QgLyBFc2NhbGF0ZSJdCgogICAgRyAtLT58QXBwcm92ZWR8IEYKICAgIEcgLS0+fFJlamVjdGVkfCBICgogICAgRiAtLT58VmFsaWR8IElbIkNvbnRyb2xsZWQgVG9vbCBFeGVjdXRpb24iXQogICAgRiAtLT58SW52YWxpZHwgSAoKICAgIEkgLS0+IEpbIlJlc3VsdCBDYXB0dXJlIl0KICAgIEogLS0+IEtbIlBvc3QtRXhlY3V0aW9uIFZhbGlkYXRpb24iXQoKICAgIEsgLS0+fFN1Y2Nlc3N8IExbIlN0YXRlIFVwZGF0ZSJdCiAgICBLIC0tPnxGYWlsdXJlIG9yIFVuY2VydGFpbnR5fCBNWyJGYWlsdXJlIEhhbmRsZXIiXQoKICAgIEwgLS0+IE5bIkV2aWRlbmNlIGFuZCBBdWRpdCBMb2ciXQogICAgTSAtLT4gTgoKICAgIE0gLS0+IE97IlJlY292ZXJ5IEFsbG93ZWQ/In0KICAgIE8gLS0+fFllc3wgQwogICAgTyAtLT58Tm98IEgKCiAgICBOIC0tPiBQWyJPYnNlcnZhYmlsaXR5IC8gT3BlcmF0b3IgVmlldyJdCmBgYAoKIyMgQ29yZSBkZXNpZ24gcHJpbmNpcGxlcwoKIyMjIDEuIFJlYXNvbmluZyBkb2VzIG5vdCBpbXBseSBhdXRob3JpdHkKClRoZSBzeXN0ZW0gbWF5IGRldGVybWluZSB0aGF0IGFuIGFjdGlvbiBpcyBkZXNpcmFibGUgd2l0aG91dCBiZWluZyBhdXRob3JpemVkIHRvIHBlcmZvcm0gaXQuCgpSZWFzb25pbmcgYW5kIGV4ZWN1dGlvbiBhdXRob3JpdHkgcmVtYWluIHNlcGFyYXRlIGNvbmNlcm5zLgoKIyMjIDIuIEV2ZXJ5IGNvbnNlcXVlbnRpYWwgYWN0aW9uIGNyb3NzZXMgYW4gYXV0aG9yaXR5IGJvdW5kYXJ5CgpBY3Rpb25zIGFyZSBjbGFzc2lmaWVkIGJlZm9yZSBleGVjdXRpb24uCgpBIHBvbGljeSBsYXllciBkZXRlcm1pbmVzIHdoZXRoZXIgdGhlIHN5c3RlbSBtYXk6CgotIGV4ZWN1dGUgYXV0b21hdGljYWxseQotIGV4ZWN1dGUgd2l0aGluIGRlZmluZWQgbGltaXRzCi0gcmVxdWVzdCBodW1hbiBhcHByb3ZhbAotIHJlamVjdCB0aGUgYWN0aW9uCi0gZXNjYWxhdGUgdG8gYW4gb3BlcmF0b3IKCiMjIyAzLiBWYWxpZGF0aW9uIG9jY3VycyBiZWZvcmUgYW5kIGFmdGVyIGV4ZWN1dGlvbgoKUHJlLWV4ZWN1dGlvbiB2YWxpZGF0aW9uIGNoZWNrcyB3aGV0aGVyIHRoZSBwcm9wb3NlZCBhY3Rpb24gaXMgc3RydWN0dXJhbGx5IHZhbGlkLCBjb250ZXh0dWFsbHkgYXBwcm9wcmlhdGUgYW5kIHBlcm1pdHRlZC4KClBvc3QtZXhlY3V0aW9uIHZhbGlkYXRpb24gZGV0ZXJtaW5lcyB3aGV0aGVyIHRoZSBpbnRlbmRlZCByZXN1bHQgYWN0dWFsbHkgb2NjdXJyZWQuCgojIyMgNC4gVG9vbHMgYXJlIGNhcGFiaWxpdGllcywgbm90IHBlcm1pc3Npb25zCgpBdmFpbGFiaWxpdHkgb2YgYSB0b29sIGRvZXMgbm90IGdpdmUgdGhlIGFnZW50IHBlcm1pc3Npb24gdG8gdXNlIGl0LgoKVGhlIHRvb2wgcmVnaXN0cnkgZGVzY3JpYmVzIHdoYXQgY2FuIHRlY2huaWNhbGx5IGJlIGRvbmUuCgpUaGUgYXV0aG9yaXR5IG1vZGVsIGRldGVybWluZXMgd2hhdCBtYXkgYmUgZG9uZS4KCiMjIyA1LiBFdmlkZW5jZSBpcyBwYXJ0IG9mIGV4ZWN1dGlvbgoKVGhlIHN5c3RlbSByZWNvcmRzIGVub3VnaCBpbmZvcm1hdGlvbiB0byByZWNvbnN0cnVjdCBjb25zZXF1ZW50aWFsIGRlY2lzaW9ucyBhbmQgYWN0aW9ucy4KClR5cGljYWwgZXZpZGVuY2UgaW5jbHVkZXM6CgotIHRyaWdnZXJpbmcgb2JqZWN0aXZlIG9yIGV2ZW50Ci0gcmVsZXZhbnQgY29udGV4dAotIHByb3Bvc2VkIGFjdGlvbgotIGF1dGhvcml0eSBkZWNpc2lvbgotIGFwcHJvdmFsIHN0YXRlCi0gdG9vbCBpbnZvY2F0aW9uCi0gZXhlY3V0aW9uIHJlc3VsdAotIHZhbGlkYXRpb24gcmVzdWx0Ci0gc3RhdGUgdHJhbnNpdGlvbgotIGZhaWx1cmUgb3IgcmVjb3ZlcnkgcGF0aAoKIyMjIDYuIEZhaWx1cmUgc2hvdWxkIHJlZHVjZSBhdXRvbm9teQoKV2hlbiBjb25maWRlbmNlLCBkYXRhIHF1YWxpdHksIHN5c3RlbSBzdGF0ZSBvciB2YWxpZGF0aW9uIGRlZ3JhZGVzLCB0aGUgYXJjaGl0ZWN0dXJlIG1vdmVzIHRvd2FyZCBhIHNhZmVyIG9wZXJhdGluZyBzdGF0ZS4KCkZhaWx1cmUgZG9lcyBub3QganVzdGlmeSBleHBhbmRpbmcgYXV0aG9yaXR5LgoKIyMgUmVmZXJlbmNlIGNvbnRyb2wgbG9vcAoKYGBgdGV4dApPQlNFUlZFCiAg4oaTCklOVEVSUFJFVAogIOKGkwpSRUFTT04KICDihpMKUFJPUE9TRQogIOKGkwpDSEVDSyBBVVRIT1JJVFkKICDihpMKVkFMSURBVEUKICDihpMKRVhFQ1VURQogIOKGkwpWRVJJRlkKICDihpMKUkVDT1JECiAg4oaTCkNPTlRJTlVFIC8gUkVDT1ZFUiAvIEVTQ0FMQVRFCmBgYAoKIyMgQXV0aG9yaXR5IG1vZGVsCgpBIHNpbXBsZSBpbXBsZW1lbnRhdGlvbiBjYW4gY2xhc3NpZnkgYWN0aW9ucyBpbnRvIGZvdXIgbGV2ZWxzOgoKfCBMZXZlbCB8IE1lYW5pbmcgfCBFeGFtcGxlIGJlaGF2aW9yIHwKfC0tLXwtLS18LS0tfAp8IEEwIHwgT2JzZXJ2ZSBvbmx5IHwgUmVhZCBzdGF0ZSwgYW5hbHl6ZSwgcmVjb21tZW5kIHwKfCBBMSB8IExvdy1yaXNrIGJvdW5kZWQgYWN0aW9uIHwgRXhlY3V0ZSB3aXRoaW4gcHJlZGVmaW5lZCBsaW1pdHMgfAp8IEEyIHwgQXBwcm92YWwgcmVxdWlyZWQgfCBQcmVwYXJlIGFjdGlvbiBhbmQgcmVxdWVzdCBhdXRob3JpemF0aW9uIHwKfCBBMyB8IFByb2hpYml0ZWQgfCBSZWZ1c2UgZXhlY3V0aW9uIGFuZCBlc2NhbGF0ZSB8CgpBdXRob3JpdHkgc2hvdWxkIGJlIGV2YWx1YXRlZCBhZ2FpbnN0IHRoZSAqKnNwZWNpZmljIGFjdGlvbiwgY3VycmVudCBjb250ZXh0IGFuZCBvcGVyYXRpbmcgc3RhdGUqKiwgbm90IGFzc2lnbmVkIHBlcm1hbmVudGx5IHRvIHRoZSBtb2RlbC4KCiMjIyBCaW5kaW5nIGFwcHJvdmFsIHRvIHRoZSByZXZpZXdlZCBhY3Rpb24KCkZvciBBMiBhY3Rpb25zLCB0aGUgdHJ1c3RlZCBvcGVyYXRvciBpbnRlcmZhY2UgY2FsbHMgYHByZXBhcmVfZm9yX3JldmlldyhhY3Rpb24pYCBhbmQgZGlzcGxheXMgdGhlIHNuYXBzaG90LCBpbmNsdWRpbmcgdGhlIHRvb2wsIHBheWxvYWQgYW5kIGRlc3RpbmF0aW9uLiBPbmNlIHRoZSBvcGVyYXRvciBhcHByb3ZlcyB0aGF0IHNuYXBzaG90LCB0aGUgaW50ZXJmYWNlIGNhbGxzIGBhcHByb3ZlKHJldmlld2VkKWAgYW5kIHBhc3NlcyB0aGUgcmVzdWx0aW5nIHNpbmdsZS11c2UgdG9rZW4gdG8gYGV4ZWN1dGUoYWN0aW9uLCBhcHByb3ZhbF90b2tlbj10b2tlbilgLgoKVGhlIGRpc3BhdGNoZXIgY29uc3VtZXMgdGhlIHRva2VuIG9uY2UgYW5kIGNvbXBhcmVzIHRoZSByZXZpZXdlZCBzbmFwc2hvdCB3aXRoIHRoZSBwcmVwYXJlZCBpbnZvY2F0aW9uLiBBIGRpZmZlcmVudCBpbi1zY29wZSBkZXN0aW5hdGlvbiBvciBwYXlsb2FkIHJlcXVpcmVzIGZyZXNoIGFwcHJvdmFsLiBBIGRlc3RpbmF0aW9uIG91dHNpZGUgdGhlIGFkYXB0ZXIncyBzY29wZSBpcyByZWplY3RlZCBiZWZvcmUgYW55IHRvb2wgY2FsbC4gQW4gQTIgdG9vbCBtdXN0IHJlZ2lzdGVyIGEgcHJlcGFyYXRpb24gZnVuY3Rpb24gdGhhdCB2YWxpZGF0ZXMgc2NvcGUgd2l0aG91dCBwZXJmb3JtaW5nIHRoZSBhY3Rpb24gYW5kIGJpbmRzIHRoZSByZXR1cm5lZCBpbnZvY2F0aW9uIHRvIHRoYXQgc2FtZSBkZXN0aW5hdGlvbi4KClRoZSBkZW1vIHVzZXMgYSBzeW50aGV0aWMgcmVjaXBpZW50IGFkYXB0ZXIgYW5kIGluLW1lbW9yeSBhcHByb3ZhbHMgc2NvcGVkIHRvIG9uZSBhZ2VudCBpbnN0YW5jZS4gSW50ZWdyYXRpbmcgYXBwbGljYXRpb25zIHN1cHBseSBhdXRoZW50aWNhdGVkIGFwcHJvdmVyIGlkZW50aXR5IGFuZCBtdWx0aS1wcm9jZXNzIGFwcHJvdmFsIHN0b3JhZ2UuCgojIyMgTG9jYWwgcmVwb3J0IGFkYXB0ZXIKCmBXb3Jrc3BhY2VSZXBvcnRzYCBwcm92aWRlcyBhbiBhcHByb3ZhbC1vbmx5IHRvb2wgb24gTGludXguIFN0YXJ0IGl0IHdpdGggYSBkZWRpY2F0ZWQsIHByZS1leGlzdGluZyBkaXJlY3RvcnkgY29udHJvbGxlZCBieSB0aGUgaW50ZWdyYXRpbmcgYXBwbGljYXRpb24uIEtlZXAgdGhlIGFkYXB0ZXIgb3BlbiB3aGlsZSB0aGUgYWdlbnQgaXMgYWN0aXZlIGFuZCByZXN0cmljdCBkaXJlY3Rvcnkgd3JpdGVzIHRvIHRoZSBhcHBsaWNhdGlvbi4gVGhlIGFkYXB0ZXIgcGlucyB0aGUgZGlyZWN0b3J5IGJ5IGRlc2NyaXB0b3IgYW5kIGFjY2VwdHMgb25seSBmbGF0IHJlcG9ydCBJRHMuIEl0IGNyZWF0ZXMgYSBjb21wbGV0ZSByZXBvcnQgYXRvbWljYWxseSB3aXRob3V0IHJlcGxhY2luZyBhbiBleGlzdGluZyByZWNvcmQuIEl0IG5ldmVyIGZvbGxvd3MgcmVwb3J0IHN5bWxpbmtzLgoKS2VlcCB0aGUgc2FtZSByZXBvcnQgSUQgYW5kIGNvbnRlbnQgZm9yIGEgcmV0cnkuIEEgZnJlc2ggYXBwcm92YWwgaXMgcmVxdWlyZWQuIFRoZSB0b29sIGNoZWNrcyB0aGF0IGV4YWN0IHJlY2VpdmluZyByZWNvcmQgYmVmb3JlIGF0dGVtcHRpbmcgcHVibGljYXRpb24uIElmIHRoZSByZWNvcmQgYWxyZWFkeSBjb250YWlucyB0aGUgZXhwZWN0ZWQgYnl0ZXMsIGl0IHJldHVybnMgYHJlY29uY2lsZWRgLiBJZiB0aGUgSUQgaGFzIGRpZmZlcmVudCBjb250ZW50LCBpdCBmYWlscyB3aXRob3V0IHJlcGxhY2luZyBpdC4gQW4gYWJzZW50IHJlY29yZCBjYW4gYmUgY3JlYXRlZCBvbmNlLiBBIGZhaWx1cmUgYWZ0ZXIgcHVibGljYXRpb24gY2FuIGJlIHJlY29uY2lsZWQgb24gcmV0cnkgd2l0aG91dCBjcmVhdGluZyBhIHNlY29uZCByZXBvcnQuIFBsdWcgaW4gc2VwYXJhdGUgYWRhcHRlcnMgZm9yIG5lc3RlZCBwYXRocyBhbmQgb3RoZXIgcmVjZWl2aW5nIHN5c3RlbXMgd2l0aCB0aGVpciBvd24gc2NvcGUgYW5kIHJlY29uY2lsaWF0aW9uIHJ1bGVzLgoKIyMjIFRvb2wgcmVzdWx0IHZhbGlkYXRpb24KClRoZSBkaXNwYXRjaGVyIHJlY29yZHMgY29tcGxldGlvbiBvbmx5IHdoZW4gdGhlIHJlc3VsdCBzYXRpc2ZpZXMgdGhlIHRvb2wncyBzdWNjZXNzIGNvbnRyYWN0LiBUaGUgZGVmYXVsdCBhY2NlcHRzIEJvb2xlYW4gYFRydWVgIG9yIGEgZGljdGlvbmFyeSB3aXRoIGF0IGxlYXN0IG9uZSBCb29sZWFuIGBleGVjdXRlZGAgb3IgYG9rYCBmbGFnLCB3aXRoIGV2ZXJ5IHJlcG9ydGVkIGZsYWcgc2V0IHRvIGBUcnVlYC4gUmVnaXN0ZXIgYHZhbGlkYXRlX3Jlc3VsdGAgZm9yIHRvb2xzIHdpdGggYSBkaWZmZXJlbnQgcmVjZWlwdCBmb3JtYXQuIFRoZSB2YWxpZGF0b3IgbXVzdCByZXR1cm4gQm9vbGVhbiBgVHJ1ZWAgYWZ0ZXIgY2hlY2tpbmcgdGhhdCByZWNlaXB0LiBBbiBleHBsaWNpdCBCb29sZWFuIGZhaWx1cmUsIGEgbWlzc2luZyByZXN1bHQgb3IgYSB2YWxpZGF0b3IgZXJyb3IgcmVjb3JkcyBgRkFJTEVEX1ZBTElEQVRJT05gLiBUaGUgb3JpZ2luYWwgcmVzdWx0IGlzIGF2YWlsYWJsZSBmb3IgaW5zcGVjdGlvbiBhbmQgdGhlIGRpc3BhdGNoZXIgZG9lcyBub3QgcmV0cnkgYXV0b21hdGljYWxseS4KCiMjIEV4ZWN1dGlvbiBjb250cmFjdAoKQmVmb3JlIGFuIGV4dGVybmFsIGFjdGlvbiBpcyBleGVjdXRlZCwgdGhlIHN5c3RlbSBzaG91bGQgYmUgYWJsZSB0byBhbnN3ZXI6CgpgYGB0ZXh0CldIQVQgaXMgYmVpbmcgZG9uZT8KV0hZIGlzIGl0IGJlaW5nIGRvbmU/CldISUNIIHRvb2wgd2lsbCBwZXJmb3JtIGl0PwpXSEFUIGF1dGhvcml0eSBwZXJtaXRzIGl0PwpXSEFUIGxpbWl0cyBhcHBseT8KSE9XIHdpbGwgc3VjY2VzcyBiZSB2ZXJpZmllZD8KV0hBVCBoYXBwZW5zIGlmIGl0IGZhaWxzPwpXSEFUIGV2aWRlbmNlIHdpbGwgYmUgcHJlc2VydmVkPwpgYGAKCklmIHRob3NlIHF1ZXN0aW9ucyBjYW5ub3QgYmUgYW5zd2VyZWQsIGV4ZWN1dGlvbiBzaG91bGQgbm90IHByb2NlZWQuCgojIyBGYWlsdXJlIGhhbmRsaW5nCgpGYWlsdXJlIG1vZGVzIHNob3VsZCBiZSBleHBsaWNpdCByYXRoZXIgdGhhbiB0cmVhdGVkIGFzIGdlbmVyaWMgZXhjZXB0aW9ucy4KCkV4YW1wbGVzIGluY2x1ZGU6CgotIHN0YWxlIG9yIGluY29tcGxldGUgY29udGV4dAotIHVuYXZhaWxhYmxlIGV4dGVybmFsIHNlcnZpY2UKLSBtYWxmb3JtZWQgdG9vbCByZXNwb25zZQotIGF1dGhvcml0eSB2aW9sYXRpb24KLSB2YWxpZGF0aW9uIGZhaWx1cmUKLSBjb250cmFkaWN0b3J5IHN0YXRlCi0gZXhjZWVkZWQgcmV0cnkgYnVkZ2V0Ci0gdW5leHBlY3RlZCBzaWRlIGVmZmVjdAotIGluc3VmZmljaWVudCBjb25maWRlbmNlCgpQb3NzaWJsZSByZXNwb25zZXMgaW5jbHVkZToKCmBgYHRleHQKcmV0cnkKcmVwYWlyCmRlZ3JhZGUgY2FwYWJpbGl0eQpyZXF1ZXN0IGFwcHJvdmFsCnN3aXRjaCB0byBvYnNlcnZhdGlvbi1vbmx5IG1vZGUKaGFsdCB0aGUgd29ya2Zsb3cKZXNjYWxhdGUgdG8gYW4gb3BlcmF0b3IKYGBgCgojIyBPYnNlcnZhYmlsaXR5CgpBIHByb2R1Y3Rpb24gaW1wbGVtZW50YXRpb24gc2hvdWxkIGV4cG9zZSBtb3JlIHRoYW4gYXBwbGljYXRpb24gbG9ncy4KCk9wZXJhdG9ycyBzaG91bGQgYmUgYWJsZSB0byBzZWU6CgotIGN1cnJlbnQgb2JqZWN0aXZlCi0gd29ya2Zsb3cgc3RhdGUKLSBwcm9wb3NlZCBhbmQgY29tcGxldGVkIGFjdGlvbnMKLSBhdXRob3JpdHkgZGVjaXNpb25zCi0gcGVuZGluZyBhcHByb3ZhbHMKLSBleHRlcm5hbCB0b29sIHN0YXR1cwotIHZhbGlkYXRpb24gc3RhdGUKLSByZXRyeSBhbmQgcmVjb3ZlcnkgYWN0aXZpdHkKLSBldmlkZW5jZSByZWZlcmVuY2VzCi0gY3VycmVudCBhdXRvbm9teSBsZXZlbAoKVGhlIHN5c3RlbSBzaG91bGQgbWFrZSBmYWlsdXJlIHZpc2libGUgcmF0aGVyIHRoYW4gc2lsZW50bHkgY29tcGVuc2F0aW5nIGZvciBpdC4KCiMjIFdoYXQgdGhpcyBhcmNoaXRlY3R1cmUgaXMgbm90CgpUaGlzIGlzIG5vdCBhIGRlc2lnbiBmb3IgdW5yZXN0cmljdGVkIGF1dG9ub21vdXMgYWdlbnRzLgoKSXQgZG9lcyBub3QgYXNzdW1lIHRoYXQgYW4gQUkgc3lzdGVtIHNob3VsZDoKCi0gZGVjaWRlIGl0cyBvd24gYXV0aG9yaXR5Ci0gc2lsZW50bHkgZXhwYW5kIGl0cyBwZXJtaXNzaW9ucwotIG1vZGlmeSBwcm9kdWN0aW9uIHBvbGljeSB3aXRob3V0IGF1dGhvcml6YXRpb24KLSBjb25jZWFsIGZhaWxlZCBhY3Rpb25zCi0gdHJlYXQgc3VjY2Vzc2Z1bCB0b29sIGFjY2VzcyBhcyBwZXJtaXNzaW9uCi0gY29udGludWUgaW5kZWZpbml0ZWx5IHdoZW4gdmFsaWRhdGlvbiBpcyB1bmF2YWlsYWJsZQoKVGhlIGFyY2hpdGVjdHVyZSBpcyBkZWxpYmVyYXRlbHkgYm91bmRlZC4KCiMjIEludGVuZGVkIGFwcGxpY2F0aW9ucwoKVGhlIHBhdHRlcm4gY2FuIGJlIGFkYXB0ZWQgdG86CgotIGVudGVycHJpc2UgQUkgYWdlbnRzCi0gb3BlcmF0aW9uYWwgYXV0b21hdGlvbgotIGVuZ2luZWVyaW5nIHdvcmtmbG93cwotIGRlY2lzaW9uIHN1cHBvcnQgc3lzdGVtcwotIEFJLWFzc2lzdGVkIGluZnJhc3RydWN0dXJlIG9wZXJhdGlvbnMKLSBmaW5hbmNpYWwgd29ya2Zsb3dzCi0gaW5kdXN0cmlhbCBzeXN0ZW1zCi0gbXVsdGktYWdlbnQgb3JjaGVzdHJhdGlvbgotIGh1bWFuLWluLXRoZS1sb29wIGV4ZWN1dGlvbiBzeXN0ZW1zCgpUaGUgZG9tYWluIG1heSBjaGFuZ2UuCgpUaGUgY29udHJvbCBhcmNoaXRlY3R1cmUgcmVtYWlucyBsYXJnZWx5IHRoZSBzYW1lLgoKIyMgUmVwb3NpdG9yeSByb2FkbWFwCgpUaGlzIHJlcG9zaXRvcnkgd2lsbCBleHBhbmQgdGhlIHJlZmVyZW5jZSBhcmNoaXRlY3R1cmUgd2l0aDoKCi0gYXV0aG9yaXR5IHBvbGljeSBleGFtcGxlcwotIHN5bnRoZXRpYyB0b29sIGludGVyZmFjZXMKLSBleGVjdXRpb24gc3RhdGUgbW9kZWxzCi0gZXZpZGVuY2Ugc2NoZW1hcwotIGZhaWx1cmUgYW5kIHJlY292ZXJ5IGV4YW1wbGVzCi0gdGVzdCBzY2VuYXJpb3MKLSBhZGRpdGlvbmFsIHN5bnRoZXRpYyB0b29sIHNjZW5hcmlvcyBhbmQgZmFpbHVyZS1yZWNvdmVyeSBjYXNlcyBmb3IgdGhlIGV4aXN0aW5nIGV4ZWN1dGFibGUgcmVmZXJlbmNlCgojIyBBdXRob3IKCioqUml6IERhdG9vKiogIApJbnRlbGxpZ2VudCBBdXRvbm9tb3VzIFN5c3RlbXMgJiBJbm5vdmF0aW9uIEFyY2hpdGVjdCB8IEFJIFN5c3RlbXMgRW5naW5lZXIgfCBJbnZlbnRvciBvZiBPcmlnaW5hbCBUZWNobm9sb2dpZXMKCltJTExBQSBFbmdpbmVlcmluZ10oaHR0cHM6Ly9pbGxhYS5haS8pCgojIyBDb3B5cmlnaHQgYW5kIGxpY2Vuc2luZwoKwqkgMjAyNiBSaXp3YW4gRGF0b28sIHRyYWRpbmcgYXMgSUxMQUEgRW5naW5lZXJpbmcuIFB1YmxpYyByZWZlcmVuY2U7IGNvbW1lcmNpYWwgbGljZW5zaW5nIGJ5IGFncmVlbWVudC4K
+# Bounded Agentic Execution Architecture
+
+**Related proof:** [Run the separate 12-check synthetic warehouse example](https://illaa.ai/workflow-verification/#synthetic), including timeouts before and after a write.
+
+[![Bounded Execution Tests](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/actions/workflows/tests.yml/badge.svg)](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/actions/workflows/tests.yml)
+
+**[ILLAA Engineering overview](https://illaa.ai/engineering/)**
+
+**December 2026 update:** [Post-merge CI passed on `025f9bc`](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/actions/runs/49655805618). See [PR #1](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/pull/1) for the independent review acknowledgment and fixes.
+
+**Original milestone:** 4/4 focused synthetic reference tests passed at the documented milestone. This public architectural reference is not an enterprise production deployment.
+
+A reference architecture for AI systems that can reason, select tools and execute actions while remaining inside explicit authority, validation and observability boundaries.
+
+The objective is not maximum autonomy.
+
+The objective is **useful autonomy with controlled authority, evidence and accountability.**
+
+## Why this architecture exists
+
+Most AI systems stop at generation or recommendation.
+
+A more capable system may need to:
+
+1. interpret changing context
+2. determine what should happen next
+3. select appropriate tools or services
+4. determine whether an action is permitted
+5. request approval when authority is insufficient
+6. execute permitted actions
+7. validate the result
+8. preserve state and evidence
+9. detect failure or uncertainty
+10. escalate rather than exceed its authority
+
+The engineering challenge is therefore not simply reasoning quality.
+
+It is the design of the complete control system around reasoning.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A["Objective / Event"] --> B["Context Assembly"]
+    B --> C["Reasoning and Planning"]
+    C --> D["Proposed Action"]
+
+    D --> E{"Authority Check"}
+
+    E -->|Permitted| F["Pre-Execution Validation"]
+    E -->|Approval Required| G["Human Approval Gate"]
+    E -->|Not Permitted| H["Reject / Escalate"]
+
+    G -->|Approved| F
+    G -->|Rejected| H
+
+    F -->|Valid| I["Controlled Tool Execution"]
+    F -->|Invalid| H
+
+    I --> J["Result Capture"]
+    J --> K["Post-Execution Validation"]
+
+    K -->|Success| L["State Update"]
+    K -->|Failure or Uncertainty| M["Failure Handler"]
+
+    L --> N["Evidence and Audit Log"]
+    M --> N
+
+    M --> O{"Recovery Allowed?"}
+    O -->|Yes| C
+    O -->|No| H
+
+    N --> P["Observability / Operator View"]
+```
+
+## Core design principles
+
+### 1. Reasoning does not imply authority
+
+The system may determine that an action is desirable without being authorized to perform it.
+
+Reasoning and execution authority remain separate concerns.
+
+### 2. Every consequential action crosses an authority boundary
+
+Actions are classified before execution.
+
+A policy layer determines whether the system may:
+
+- execute automatically
+- execute within defined limits
+- request human approval
+- reject the action
+- escalate to an operator
+
+### 3. Validation occurs before and after execution
+
+Pre-execution validation checks whether the proposed action is structurally valid, contextually appropriate and permitted.
+
+Post-execution validation determines whether the intended result actually occurred.
+
+### 4. Tools are capabilities, not permissions
+
+Availability of a tool does not give the agent permission to use it.
+
+The tool registry describes what can technically be done.
+
+The authority model determines what may be done.
+
+### 5. Evidence is part of execution
+
+The system records enough information to reconstruct consequential decisions and actions.
+
+Typical evidence includes:
+
+- triggering objective or event
+- relevant context
+- proposed action
+- authority decision
+- approval state
+- tool invocation
+- execution result
+- validation result
+- state transition
+- failure or recovery path
+
+### 6. Failure should reduce autonomy
+
+When confidence, data quality, system state or validation degrades, the architecture moves toward a safer operating state.
+
+Failure does not justify expanding authority.
+
+## Reference control loop
+
+```text
+OBSERVE
+  ↓
+INTERPRET
+  ↓
+REASON
+  ↓
+PROPOSE
+  ↓
+CHECK AUTHORITY
+  ↓
+VALIDATE
+  ↓
+EXECUTE
+  ↓
+VERIFY
+  ↓
+RECORD
+  ↓
+CONTINUE / RECOVER / ESCALATE
+```
+
+## Authority model
+
+A simple implementation can classify actions into four levels:
+
+| Level | Meaning | Example behavior |
+|---|---|---|
+| A0 | Observe only | Read state, analyze, recommend |
+| A1 | Low-risk bounded action | Execute within predefined limits |
+| A2 | Approval required | Prepare action and request authorization |
+| A3 | Prohibited | Refuse execution and escalate |
+
+Authority should be evaluated against the **specific action, current context and operating state**, not assigned permanently to the model.
+
+### Binding approval to the reviewed action
+
+For A2 actions, the trusted operator interface calls `prepare_for_review(action)` and displays the snapshot, including the tool, payload and destination. Once the operator approves that snapshot, the interface calls `approve(reviewed)` and passes the resulting single-use token to `execute(action, approval_token=token)`.
+
+The dispatcher consumes the token once and compares the reviewed snapshot with the prepared invocation. A different in-scope destination or payload requires fresh approval. A destination outside the adapter's scope is rejected before any tool call. An A2 tool must register a preparation function that validates scope without performing the action and binds the returned invocation to that same destination.
+
+The demo uses a synthetic recipient adapter and in-memory approvals scoped to one agent instance. Integrating applications supply authenticated approver identity and multi-process approval storage.
+
+### Local report adapter
+
+`WorkspaceReports` provides an approval-only tool on Linux. Start it with a dedicated, pre-existing directory controlled by the integrating application. Keep the adapter open while the agent is active and restrict directory writes to the application. The adapter pins the directory by descriptor and accepts only flat report IDs. It creates a complete report atomically without replacing an existing record. It never follows report symlinks.
+
+Keep the same report ID and content for a retry. A fresh approval is required. The tool checks that exact receiving record before attempting publication. If the record already contains the expected bytes, it returns `reconciled`. If the ID has different content, it fails without replacing it. An absent record can be created once. A failure after publication can be reconciled on retry without creating a second report. Plug in separate adapters for nested paths and other receiving systems with their own scope and reconciliation rules.
+
+### Tool result validation
+
+The dispatcher records completion only when the result satisfies the tool's success contract. The default accepts Boolean `True` or a dictionary with at least one Boolean `executed` or `ok` flag, with every reported flag set to `True`. Register `validate_result` for tools with a different receipt format. The validator must return Boolean `True` after checking that receipt. An explicit Boolean failure, a missing result or a validator error records `FAILED_VALIDATION`. The original result is available for inspection and the dispatcher does not retry automatically.
+
+## Execution contract
+
+Before an external action is executed, the system should be able to answer:
+
+```text
+WHAT is being done?
+WHY is it being done?
+WHICH tool will perform it?
+WHAT authority permits it?
+WHAT limits apply?
+HOW will success be verified?
+WHAT happens if it fails?
+WHAT evidence will be preserved?
+```
+
+If those questions cannot be answered, execution should not proceed.
+
+## Failure handling
+
+Failure modes should be explicit rather than treated as generic exceptions.
+
+Examples include:
+
+- stale or incomplete context
+- unavailable external service
+- malformed tool response
+- authority violation
+- validation failure
+- contradictory state
+- exceeded retry budget
+- unexpected side effect
+- insufficient confidence
+
+Possible responses include:
+
+```text
+retry
+repair
+degrade capability
+request approval
+switch to observation-only mode
+halt the workflow
+escalate to an operator
+```
+
+## Observability
+
+A production implementation should expose more than application logs.
+
+Operators should be able to see:
+
+- current objective
+- workflow state
+- proposed and completed actions
+- authority decisions
+- pending approvals
+- external tool status
+- validation state
+- retry and recovery activity
+- evidence references
+- current autonomy level
+
+The system should make failure visible rather than silently compensating for it.
+
+## What this architecture is not
+
+This is not a design for unrestricted autonomous agents.
+
+It does not assume that an AI system should:
+
+- decide its own authority
+- silently expand its permissions
+- modify production policy without authorization
+- conceal failed actions
+- treat successful tool access as permission
+- continue indefinitely when validation is unavailable
+
+The architecture is deliberately bounded.
+
+## Intended applications
+
+The pattern can be adapted to:
+
+- enterprise AI agents
+- operational automation
+- engineering workflows
+- decision support systems
+- AI-assisted infrastructure operations
+- financial workflows
+- industrial systems
+- multi-agent orchestration
+- human-in-the-loop execution systems
+
+The domain may change.
+
+The control architecture remains largely the same.
+
+## Repository roadmap
+
+This repository will expand the reference architecture with:
+
+- authority policy examples
+- synthetic tool interfaces
+- execution state models
+- evidence schemas
+- failure and recovery examples
+- test scenarios
+- additional synthetic tool scenarios and failure-recovery cases for the existing executable reference
+
+## Author
+
+**Riz Datoo**  
+Intelligent Autonomous Systems & Innovation Architect | AI Systems Engineer | Inventor of Original Technologies
+
+[ILLAA Engineering](https://illaa.ai/)
+
+## Copyright and licensing
+
+© 2026 Rizwan Datoo, trading as ILLAA Engineering. Public reference; commercial licensing by agreement.
