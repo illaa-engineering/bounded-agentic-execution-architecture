@@ -1,12 +1,14 @@
 # Bounded Agentic Execution Architecture
 
-**Related proof:** [Rerun the synthetic warehouse handoff tests](https://illaa.ai/workflow-verification/#synthetic) to compare expected and recorded outcomes for approvals, duplicate requests and receiving-record mismatches.
+**Related proof:** [Run the separate 12-check synthetic warehouse example](https://illaa.ai/workflow-verification/#synthetic), including timeouts before and after a write.
 
 [![Bounded Execution Tests](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/actions/workflows/tests.yml/badge.svg)](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/actions/workflows/tests.yml)
 
 **[ILLAA Engineering overview](https://illaa.ai/engineering/)**
 
-**Recorded evidence:** 4/4 focused synthetic reference tests passed at the documented milestone. This public architectural reference is not an enterprise production deployment.
+**December 2026 update:** [Post-merge CI passed on `025f9bc`](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/actions/runs/49655805618). See [PR #1](https://github.com/illaa-engineering/bounded-agentic-execution-architecture/pull/1) for the independent review acknowledgment and fixes.
+
+**Original milestone:** 4/4 focused synthetic reference tests passed at the documented milestone. This public architectural reference is not an enterprise production deployment.
 
 A reference architecture for AI systems that can reason, select tools and execute actions while remaining inside explicit authority, validation and observability boundaries.
 
